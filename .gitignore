@@ -1,0 +1,29 @@
+# macOS and editor metadata
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Downloaded and generated data
+data/*
+!data/README.md
+*.part
+*.tmp
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local databases and intermediate artefacts
+*.duckdb
+*.sqlite
+*.db
